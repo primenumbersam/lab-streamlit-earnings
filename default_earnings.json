@@ -1,0 +1,85 @@
+{
+  "snapshot_date": "2026-12-07",
+  "tickers": {
+    "AAPL": {
+      "earnings qtr (past)": "Q4 2026",
+      "EPS estimate (past)": "$2.03",
+      "EPS actual (past)": "$2.10",
+      "earnings (next)": "2027-01-27",
+      "earnings time (next)": "TBD",
+      "EPS estimate (next)": "$2.96"
+    },
+    "PLTR": {
+      "earnings qtr (past)": "Q3 2026",
+      "EPS estimate (past)": "$0.42",
+      "EPS actual (past)": "$0.44",
+      "earnings (next)": "2027-02-01",
+      "earnings time (next)": "AMC",
+      "EPS estimate (next)": "$0.53"
+    },
+    "META": {
+      "earnings qtr (past)": "Q3 2026",
+      "EPS estimate (past)": "$6.87",
+      "EPS actual (past)": "$7.40",
+      "earnings (next)": "2027-01-26",
+      "earnings time (next)": "AMC",
+      "EPS estimate (next)": "$8.55"
+    },
+    "GOOGL": {
+      "earnings qtr (past)": "Q3 2026",
+      "EPS estimate (past)": "$3.11",
+      "EPS actual (past)": "$2.67",
+      "earnings (next)": "2027-02-02",
+      "earnings time (next)": "AMC",
+      "EPS estimate (next)": "$3.23"
+    },
+    "AMZN": {
+      "earnings qtr (past)": "Q3 2026",
+      "EPS estimate (past)": "$2.00",
+      "EPS actual (past)": "$1.89",
+      "earnings (next)": "2027-02-03",
+      "earnings time (next)": "AMC",
+      "EPS estimate (next)": "$2.44"
+    },
+    "MSFT": {
+      "earnings qtr (past)": "Q1 2027",
+      "EPS estimate (past)": "$4.82",
+      "EPS actual (past)": "$4.89",
+      "earnings (next)": "2027-01-26",
+      "earnings time (next)": "TBD",
+      "EPS estimate (next)": "$4.96"
+    },
+    "NVDA": {
+      "earnings qtr (past)": "Q3 2027",
+      "EPS estimate (past)": "$2.53",
+      "EPS actual (past)": "$2.68",
+      "earnings (next)": "2027-02-23",
+      "earnings time (next)": "AMC",
+      "EPS estimate (next)": "$2.94"
+    },
+    "AMD": {
+      "earnings qtr (past)": "Q3 2026",
+      "EPS estimate (past)": "$1.97",
+      "EPS actual (past)": "$2.09",
+      "earnings (next)": "2027-02-01",
+      "earnings time (next)": "AMC",
+      "EPS estimate (next)": "$2.98"
+    },
+    "MU": {
+      "earnings qtr (past)": "Q4 2026",
+      "EPS estimate (past)": "$32.56",
+      "EPS actual (past)": "$33.42",
+      "earnings (next)": "2026-12-17",
+      "earnings time (next)": "AMC",
+      "EPS estimate (next)": "$39.39"
+    },
+    "NET": {
+      "earnings qtr (past)": "Q3 2026",
+      "EPS estimate (past)": "$0.35",
+      "EPS actual (past)": "$0.38",
+      "earnings (next)": "2027-02-08",
+      "earnings time (next)": "AMC",
+      "EPS estimate (next)": "$0.44"
+    }
+  }
+}
